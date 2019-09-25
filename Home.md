@@ -1,5 +1,6 @@
 Welcome to the ScheduleMakerWCSU wiki!
 Plans for code:
+* add command line args
 * change title to "schedule for ___"
 * output should be a stringstream
 * Check TBA for jsonifyTime
