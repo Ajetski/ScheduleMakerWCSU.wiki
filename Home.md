@@ -1,7 +1,7 @@
 Welcome to the ScheduleMakerWCSU wiki! <br>
 <h1>Plans for code:</h1>
 
-* add command line args
+* add "-." options for command line args
 * <strike>change title to "schedule for ___"</strike>
 * <strike>output should be a stringstream</strike>
 * <strike>Check TBA for jsonifyTime</strike>
