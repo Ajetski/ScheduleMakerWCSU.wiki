@@ -1,5 +1,4 @@
 Welcome to the ScheduleMakerWCSU wiki!
-<hr>
 Plans for code:
 * add command line args
 * <strike>change title to "schedule for ___"</strike>
