@@ -9,4 +9,4 @@ Plans for code:
 * change size < 1 to empty()
 * replace all hardcoded numbers with enums
 * <strike>replace colorIter w/ vector.pop(0)</strike>
-* replace size_t w/ proper types (ex string::size_type)
+* <strike>replace size_t w/ proper types (ex string::size_type)</strike>
