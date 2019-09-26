@@ -1,6 +1,6 @@
-<h1>Welcome to the ScheduleMakerWCSU wiki!<h1>
+Welcome to the ScheduleMakerWCSU wiki!
 <hr>
-<h2>Plans for code:</h2>
+Plans for code:
 * add command line args
 * <strike>change title to "schedule for ___"</strike>
 * <strike>output should be a stringstream</strike>
