@@ -1,6 +1,7 @@
 Welcome to the ScheduleMakerWCSU wiki! <br>
 <h1>Plans for code:</h1>
 
+* fix the section numbers to be added as 2 digit numbers
 * <strike>add "-." options for command line args</strike>
 * <strike>change title to "schedule for ___"</strike>
 * <strike>output should be a stringstream</strike>
