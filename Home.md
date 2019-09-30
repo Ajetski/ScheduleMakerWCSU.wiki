@@ -1,7 +1,7 @@
 Welcome to the ScheduleMakerWCSU wiki! <br>
 <h1>Plans for code:</h1>
 
-* Rename files
+* <strike>Rename files<strike>
 * allow user to input entire path
 * 76-84 look at order of processing to be consistent (switch i and o locations)
 * change i to other name @75
