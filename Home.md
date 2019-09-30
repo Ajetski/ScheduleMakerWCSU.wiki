@@ -3,15 +3,15 @@ Welcome to the ScheduleMakerWCSU wiki! <br>
 
 * <strike>Rename files<strike>
 * allow user to input entire path
-* 76-84 look at order of processing to be consistent (switch i and o locations)
-* change i to other name @75
+* <strike>76-84 look at order of processing to be consistent (switch i and o locations)<strike>
+* <strike>change i to other name @75<strike>
 * make 2 checks for inputPath.empty() (dont open files till later)
-* validate input for prof (94), put it in a while loop
+* <strike>validate input for prof (94), put it in a while loop<strike>
 * always process, input, prof, output
 * separate main for taking inputPath, prof, and outputPath, put other stuff in functions
 * make output a file stream
-* change vectorizeString name to splitRow
-* change classVec to sectionTable
+* <strike>change vectorizeString name to splitRow<strike>
+* <strike>change classVec to sectionTable<strike>
 * fix the section numbers to be added as 2 digit numbers
 * <strike>add "-." options for command line args</strike>
 * <strike>change title to "schedule for ___"</strike>
