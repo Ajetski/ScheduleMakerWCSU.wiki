@@ -12,7 +12,7 @@ Welcome to the ScheduleMakerWCSU wiki! <br>
 * make output a file stream
 * <strike>change vectorizeString name to splitRow<strike>
 * <strike>change classVec to sectionTable<strike>
-* fix the section numbers to be added as 2 digit numbers
+* <strike>fix the section numbers to be added as 2 digit numbers<strike>
 * <strike>add "-." options for command line args</strike>
 * <strike>change title to "schedule for ___"</strike>
 * <strike>output should be a stringstream</strike>
