@@ -8,7 +8,7 @@ Welcome to the ScheduleMakerWCSU wiki! <br>
 * <strike>make 2 checks for inputPath.empty() (dont open files till later)</strike>
 * <strike>validate input for prof (94), put it in a while loop<strike>
 * always process, input, prof, output
-* separate main for taking inputPath, prof, and outputPath, put other stuff in functions
+* <strike>separate main for taking inputPath, prof, and outputPath, put other stuff in functions</strike>
 * <strike>make output a file stream</strike>
 * <strike>change vectorizeString name to splitRow<strike>
 * <strike>change classVec to sectionTable<strike>
