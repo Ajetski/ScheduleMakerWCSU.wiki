@@ -2,14 +2,14 @@ Welcome to the ScheduleMakerWCSU wiki! <br>
 <h1>Plans for code:</h1>
 
 * <strike>Rename files<strike>
-* allow user to input entire path
+* <strike>allow user to input entire path</strike>
 * <strike>76-84 look at order of processing to be consistent (switch i and o locations)<strike>
 * <strike>change i to other name @75<strike>
-* make 2 checks for inputPath.empty() (dont open files till later)
+* <strike>make 2 checks for inputPath.empty() (dont open files till later)</strike>
 * <strike>validate input for prof (94), put it in a while loop<strike>
 * always process, input, prof, output
 * separate main for taking inputPath, prof, and outputPath, put other stuff in functions
-* make output a file stream
+* <strike>make output a file stream</strike>
 * <strike>change vectorizeString name to splitRow<strike>
 * <strike>change classVec to sectionTable<strike>
 * <strike>fix the section numbers to be added as 2 digit numbers<strike>
